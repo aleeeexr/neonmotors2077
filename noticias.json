@@ -1,0 +1,28 @@
+{
+  "destacada": {
+    "titulo": "Arasaka y Rayfield presentan el Guinevere Prototype: el supercoche corporativo definitivo",
+    "fecha": "2025-09-15",
+    "resumen": "En colaboración exclusiva, Arasaka y Rayfield han desvelado el Guinevere Prototype, un vehículo blindado, ultra-rápido y con tecnología de hackeo integrada. Solo para ejecutivos de alto nivel y operaciones especiales. ¿Te atreves a soñar con conducirlo?",
+  "imagen": "images/RayfieldGuinevereFront.webp"
+  },
+  "noticias": [
+    {
+      "titulo": "Nuevo modelo Rayfield Caliburn disponible",
+      "fecha": "2025-09-10",
+      "resumen": "El superdeportivo Rayfield Caliburn ya está en nuestro concesionario. ¡Ven a probarlo y siente la velocidad de Night City!",
+  "imagen": "images/RayfieldCaliburnFront.webp"
+    },
+    {
+      "titulo": "Evento de presentación: Archer Quartz Specter",
+      "fecha": "2025-09-05",
+      "resumen": "Asiste a la presentación exclusiva del Archer Quartz Specter, edición limitada con motor V12 y mejoras aerodinámicas.",
+  "imagen": "images/QuartzSpecterFront.webp"
+    },
+    {
+      "titulo": "¡Descuentos en motocicletas!",
+      "fecha": "2025-08-28",
+      "resumen": "Durante septiembre, todas las motocicletas tienen un 10% de descuento. ¡No te lo pierdas!",
+  "imagen": "images/KusanagiFront.webp"
+    }
+  ]
+}
